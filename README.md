@@ -60,17 +60,17 @@ Working through lessons on methods, arrays, classes, objects, and inheritance ne
 ### Topic 3: Methods and Arrays
 - **What I learned:** I learned how to break programs into reusable blocks using methods, pass data through method parameters, store collections of values in arrays, and apply basic array algorithms.
 - **What was hard, and what helped:** Honestly, every part of this topic felt challenging for me at first, especially seeing how methods, parameters, and arrays work together. Working through the Hands-On Activity (VPL activity) helped me start grasping how the concepts actually function in code.
-- **My best program here:** [link to the file](03-Methods-and-Arrays)
+- **My best program here:** [Hands-On Activity - Flores.java](<03-Methods-and-Arrays/Hands-On Activity/Flores.java>)
 
 ### Topic 4: Classes and Objects
 - **What I learned:** I learned the foundations of Object-Oriented Programming (OOP), including how to design classes and objects, initialize data using constructors, and protect fields through encapsulation.
 - **What was hard, and what helped:** Everything in this module felt difficult for me at first because shifting to an object-oriented way of thinking was completely new. Working through the School Coop Item (VPL activity) helped me put all those pieces together and see how classes, constructors, and encapsulation work in practice.
-- **My best program here:** [link to the file](04-Classes-and-Objects)
+- **My best program here:** [School Coop Item (CoopItem.java & Flores.java)](<04-Classes-and-Objects/School Coop Item>)
 
 ### Topic 5: Inheritance
 - **What I learned:** I learned how inheritance lets subclasses reuse attributes and behaviors from a parent class, as well as how to use extends, super, and method overriding in Java.
 - **What was hard, and what helped:** Just like the previous topic, everything in this module felt difficult at first, especially keeping track of how super and method overriding connect parent and child classes. Working through the School Coop Item (Inheritance) (VPL activity) helped me apply those concepts hands-on and understand how inheritance works in practice.
-- **My best program here:** [link to the file](05-Inheritance)
+- **My best program here:** [School Coop Item (Inheritance) - All Classes](<05-Inheritance/School Coop Item (Inheritance)>)
 
 ---
 
