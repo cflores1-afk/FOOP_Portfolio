@@ -54,7 +54,7 @@ Working through lessons on methods, arrays, classes, objects, and inheritance ne
 
 ### Topic 2: Control Structures
 - **What I learned:** I learned how to control program flow using conditional statements (if-else, if-else if-else, and switch), looping statements (for, while, and do-while), as well as nested loops and break and continue statements.
-- **What was hard, and what helped:** Control Structures Proper was the hardest part for me because keeping track of if and else conditions felt confusing at first. Breaking the conditions down step by step helped me finally get the logic right—and completing the Library Fine Checker (VPL activity) became one of the programs I'm proudest of.
+- **What was hard, and what helped:** Control Structures Proper was the hardest part for me because keeping track of if and else conditions felt confusing at first. Breaking the conditions down step by step helped me finally get the logic right, and completing the Library Fine Checker (VPL activity) became one of the programs I'm proudest of.
 - **My best program here:** [link to the file](02-Control-Structures)
 
 ### Topic 3: Methods and Arrays
