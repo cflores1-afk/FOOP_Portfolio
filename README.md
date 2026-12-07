@@ -50,7 +50,7 @@ Working through lessons on methods, arrays, classes, objects, and inheritance ne
 ### Topic 1: Java Basics
 - **What I learned:** I learned the foundations of Java programming, including an introduction to Java, variables and data types, operators and type casting, print formatting, and handling user input.
 - **What was hard, and what helped:** At first, using relational and logical operators felt challenging, especially during the BMI Check (VPL activity). Putting in extra effort to practice and trace how the conditions worked helped me master them and complete the task.
-- **My best program here:** [link to the file](01-Java-Basics)
+- **My best program here:** [BMI Check (Easy) - Flores.java](<01-Java-Basics/BMI Check (Easy)/Flores.java>)
 
 ### Topic 2: Control Structures
 - **What I learned:** I learned how to control program flow using conditional statements (if-else, if-else if-else, and switch), looping statements (for, while, and do-while), as well as nested loops and break and continue statements.
