@@ -1,4 +1,4 @@
-# [Christina B. Flores]: FOOP Portfolio
+# Christina B. Flores: FOOP Portfolio
 
 Grade 12 Pre-CS learner at Ateneo de Davao University Senior High School (SY 2026–2027) who enjoys tackling Java problems and exploring the fundamentals of object-oriented programming.
 
